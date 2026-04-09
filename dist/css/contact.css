@@ -1,0 +1,29 @@
+.contact-form-card {
+    background: blueviolet;
+}
+
+.form-control-contact {
+    background-color: white;
+    border: 1px solid #ddd;
+}
+
+.form-control-contact:focus {
+    outline: none;
+    border-color: plum;
+    box-shadow: 0 0 0 0.25rem rgba(221, 160, 221, 0.25);
+}
+
+.btn-contact {
+    background-color: rgb(98, 50, 142);
+    color: wheat;
+    font-weight: bold;
+    border: 2px solid rgb(98, 50, 142);
+    transition: 0.3s;
+}
+
+.btn-contact:hover {
+    background-color: plum;
+    border-color: plum;
+    color: rgb(98, 50, 142);
+    transform: translateY(-2px);
+}

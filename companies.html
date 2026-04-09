@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tee Event Hub - Companies</title>
+    <link rel="stylesheet" href="dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="dist/css/index.css">
+    <link rel="stylesheet" href="dist/css/companies.css">
+</head>
+<body class="d-flex flex-column min-vh-100 section-bg shadow-none gap-0 m-0">
+
+    <!-- Navbar from index.html -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-custom fixed-top">
+        <div class="container-fluid px-4">
+            <a class="navbar-brand logo" href="index.html">
+                <img class="logo-image" src="img/Party-themed_logo_for_TEE_Event_Hub-removebg-preview.png" alt="Logo" style="width: 50px;">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav links">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="categories.html">Categories</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="companies.html">Companies</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="flex-grow-1" style="margin-top: 80px;">
+        <section class="company-hero text-center py-5">
+            <div class="container">
+                <h1 class="display-5 fw-bold mb-3" style="color: rgb(110, 23, 192);">Discover Event Service Providers</h1>
+                <p class="lead" style="color: rgb(107, 33, 175);">Browse through the top rated companies that can help make your event successful.</p>
+            </div>
+        </section>
+
+        <!-- Filters and Search -->
+        <section class="container mb-5">
+            <div class="row align-items-center justify-content-center g-3">
+                <div class="col-lg-8">
+                    <div class="d-flex flex-wrap gap-2 justify-content-center justify-content-lg-start">
+                        <span class="badge rounded-pill filter-badge active-filter">All</span>
+                        <span class="badge rounded-pill filter-badge">Weddings</span>
+                        <span class="badge rounded-pill filter-badge">Birthdays</span>
+                        <span class="badge rounded-pill filter-badge">Corporate Events</span>
+                        <span class="badge rounded-pill filter-badge">Concerts</span>
+                        <span class="badge rounded-pill filter-badge">Social Gatherings</span>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <input type="text" class="form-control form-control-custom search-input rounded-pill shadow-sm py-2 px-4" placeholder="Search companies...">
+                </div>
+            </div>
+        </section>
+
+        <!-- COMPANIES GRID -->
+        <section class="company-grid py-4 mb-5">
+            <div class="container">
+                <div class="row g-4 justify-content-center">
+
+                    <!-- COMPANY CARD 1 -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card h-100 company-list-card d-flex flex-column">
+                            <img src="img/image7 (2).jpeg" class="card-img-top card-img-custom p-3" style="border-radius: 20px;" alt="De Shield Events">
+                            <div class="card-body d-flex flex-column pt-1">
+                                <h3 class="h5 company-name fw-bold">De Shield Events</h3>
+                                <div class="tags mb-2 d-flex flex-wrap gap-1">
+                                    <span class="badge rounded-pill tag-badge">Weddings</span>
+                                    <span class="badge rounded-pill tag-badge">Birthdays</span>
+                                </div>
+                                <div class="rating mb-2">
+                                    <span style="color: darkorange;">&#9733;</span><span class="fw-bold ms-1" style="color: blueviolet;">5.0</span>
+                                    <span style="color: darkorange;">&#9733;</span> <span style="color: blueviolet;">&#9733;</span> <span style="color: blueviolet;">&#9733;</span> <span style="color: blueviolet;">&#9733;</span>
+                                </div>
+                                <p class="description flex-grow-1">Specializing in elegant and customized wedding and birthday events.</p>
+                                <div class="d-flex gap-2 mt-auto pt-3">
+                                    <button class="btn btn-primary-custom flex-fill rounded-pill">View Profile</button>
+                                    <button class="btn btn-outline-custom flex-fill rounded-pill">Contact</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- COMPANY CARD 2 -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card h-100 company-list-card d-flex flex-column">
+                            <img src="img/image6 (5).jpeg" class="card-img-top card-img-custom p-3" style="border-radius: 20px;" alt="Alpha Event Planners">
+                            <div class="card-body d-flex flex-column pt-1">
+                                <h3 class="h5 company-name fw-bold">Alpha Event Planners</h3>
+                                <div class="tags mb-2 d-flex flex-wrap gap-1">
+                                    <span class="badge rounded-pill tag-badge">Corporate</span>
+                                    <span class="badge rounded-pill tag-badge">Luxury</span>
+                                </div>
+                                <div class="rating mb-2">
+                                    <span style="color: darkorange;">&#9733;</span><span class="fw-bold ms-1" style="color: blueviolet;">4.8</span>
+                                    <span style="color: darkorange;">&#9733;</span> <span style="color: blueviolet;">&#9733;</span> <span style="color: blueviolet;">&#9733;</span> <span style="color: blueviolet;">&#9733;</span>
+                                </div>
+                                <p class="description flex-grow-1">Professional planners delivering unforgettable corporate events.</p>
+                                <div class="d-flex gap-2 mt-auto pt-3">
+                                    <button class="btn btn-primary-custom flex-fill rounded-pill">View Profile</button>
+                                    <button class="btn btn-outline-custom flex-fill rounded-pill">Contact</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- COMPANY CARD 3 -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card h-100 company-list-card d-flex flex-column">
+                            <img src="img/image5 (4).jpeg" class="card-img-top card-img-custom p-3" style="border-radius: 20px;" alt="CV Events">
+                            <div class="card-body d-flex flex-column pt-1">
+                                <h3 class="h5 company-name fw-bold">CV Events</h3>
+                                <div class="tags mb-2 d-flex flex-wrap gap-1">
+                                    <span class="badge rounded-pill tag-badge">Decor</span>
+                                    <span class="badge rounded-pill tag-badge">Weddings</span>
+                                </div>
+                                <div class="rating mb-2">
+                                    <span style="color: darkorange;">&#9733;</span><span class="fw-bold ms-1" style="color: blueviolet;">4.0</span>
+                                    <span style="color: darkorange;">&#9733;</span> <span style="color: blueviolet;">&#9733;</span> <span style="color: blueviolet;">&#9733;</span>
+                                </div>
+                                <p class="description flex-grow-1">Creative decorators bringing dream wedding designs to life.</p>
+                                <div class="d-flex gap-2 mt-auto pt-3">
+                                    <button class="btn btn-primary-custom flex-fill rounded-pill">View Profile</button>
+                                    <button class="btn btn-outline-custom flex-fill rounded-pill">Contact</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- COMPANY CARD 4 -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card h-100 company-list-card d-flex flex-column">
+                            <img src="img/image4 (7).jpeg" class="card-img-top card-img-custom p-3" style="border-radius: 20px;" alt="Enchanted Events">
+                            <div class="card-body d-flex flex-column pt-1">
+                                <h3 class="h5 company-name fw-bold">Enchanted Events</h3>
+                                <div class="tags mb-2 d-flex flex-wrap gap-1">
+                                    <span class="badge rounded-pill tag-badge">Weddings</span>
+                                    <span class="badge rounded-pill tag-badge">Birthdays</span>
+                                </div>
+                                <div class="rating mb-2">
+                                    <span style="color: darkorange;">&#9733;</span><span class="fw-bold ms-1" style="color: blueviolet;">4.7</span>
+                                    <span style="color: darkorange;">&#9733;</span> <span style="color: blueviolet;">&#9733;</span> <span style="color: blueviolet;">&#9733;</span> <span style="color: blueviolet;">&#9733;</span>
+                                </div>
+                                <p class="description flex-grow-1">Specializing in elegant and customized wedding and birthday events.</p>
+                                <div class="d-flex gap-2 mt-auto pt-3">
+                                    <button class="btn btn-primary-custom flex-fill rounded-pill">View Profile</button>
+                                    <button class="btn btn-outline-custom flex-fill rounded-pill">Contact</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- COMPANY CARD 5 -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card h-100 company-list-card d-flex flex-column">
+                            <img src="img/image2 (10).jpeg" class="card-img-top card-img-custom p-3" style="border-radius: 20px;" alt="Cruise Events">
+                            <div class="card-body d-flex flex-column pt-1">
+                                <h3 class="h5 company-name fw-bold">Cruise Events</h3>
+                                <div class="tags mb-2 d-flex flex-wrap gap-1">
+                                    <span class="badge rounded-pill tag-badge">Corporate</span>
+                                    <span class="badge rounded-pill tag-badge">Luxury</span>
+                                </div>
+                                <div class="rating mb-2">
+                                    <span style="color: darkorange;">&#9733;</span><span class="fw-bold ms-1" style="color: blueviolet;">4.2</span>
+                                    <span style="color: darkorange;">&#9733;</span> <span style="color: blueviolet;">&#9733;</span> <span style="color: blueviolet;">&#9733;</span> <span style="color: blueviolet;">&#9733;</span>
+                                </div>
+                                <p class="description flex-grow-1">Professional planners delivering unforgettable corporate events.</p>
+                                <div class="d-flex gap-2 mt-auto pt-3">
+                                    <button class="btn btn-primary-custom flex-fill rounded-pill">View Profile</button>
+                                    <button class="btn btn-outline-custom flex-fill rounded-pill">Contact</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- COMPANY CARD 6 -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card h-100 company-list-card d-flex flex-column">
+                            <img src="img/image1 (15).jpeg" class="card-img-top card-img-custom p-3" style="border-radius: 20px;" alt="Adewealth Events">
+                            <div class="card-body d-flex flex-column pt-1">
+                                <h3 class="h5 company-name fw-bold">Adewealth Events</h3>
+                                <div class="tags mb-2 d-flex flex-wrap gap-1">
+                                    <span class="badge rounded-pill tag-badge">Decor</span>
+                                    <span class="badge rounded-pill tag-badge">Weddings</span>
+                                </div>
+                                <div class="rating mb-2">
+                                    <span style="color: darkorange;">&#9733;</span><span class="fw-bold ms-1" style="color: blueviolet;">4.0</span>
+                                    <span style="color: darkorange;">&#9733;</span> <span style="color: blueviolet;">&#9733;</span> <span style="color: blueviolet;">&#9733;</span>
+                                </div>
+                                <p class="description flex-grow-1">Creative decorators bringing dream wedding designs to life.</p>
+                                <div class="d-flex gap-2 mt-auto pt-3">
+                                    <button class="btn btn-primary-custom flex-fill rounded-pill">View Profile</button>
+                                    <button class="btn btn-outline-custom flex-fill rounded-pill">Contact</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- COMPANY CARD 7 -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card h-100 company-list-card d-flex flex-column">
+                            <img src="img/image0 (26).jpeg" class="card-img-top card-img-custom p-3" style="border-radius: 20px;" alt="Ciaxluxe Events">
+                            <div class="card-body d-flex flex-column pt-1">
+                                <h3 class="h5 company-name fw-bold">Ciaxluxe Events</h3>
+                                <div class="tags mb-2 d-flex flex-wrap gap-1">
+                                    <span class="badge rounded-pill tag-badge">Weddings</span>
+                                    <span class="badge rounded-pill tag-badge">Birthdays</span>
+                                </div>
+                                <div class="rating mb-2">
+                                    <span style="color: darkorange;">&#9733;</span><span class="fw-bold ms-1" style="color: blueviolet;">4.4</span>
+                                    <span style="color: darkorange;">&#9733;</span> <span style="color: blueviolet;">&#9733;</span> <span style="color: blueviolet;">&#9733;</span> <span style="color: blueviolet;">&#9733;</span>
+                                </div>
+                                <p class="description flex-grow-1">Specializing in elegant and customized wedding and birthday events.</p>
+                                <div class="d-flex gap-2 mt-auto pt-3">
+                                    <button class="btn btn-primary-custom flex-fill rounded-pill">View Profile</button>
+                                    <button class="btn btn-outline-custom flex-fill rounded-pill">Contact</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- COMPANY CARD 8 -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card h-100 company-list-card d-flex flex-column">
+                            <img src="img/image2 (11).jpeg" class="card-img-top card-img-custom p-3" style="border-radius: 20px;" alt="Cedarpoint Events">
+                            <div class="card-body d-flex flex-column pt-1">
+                                <h3 class="h5 company-name fw-bold">Cedarpoint Events</h3>
+                                <div class="tags mb-2 d-flex flex-wrap gap-1">
+                                    <span class="badge rounded-pill tag-badge">Corporate</span>
+                                    <span class="badge rounded-pill tag-badge">Luxury</span>
+                                </div>
+                                <div class="rating mb-2">
+                                    <span style="color: darkorange;">&#9733;</span><span class="fw-bold ms-1" style="color: blueviolet;">4.1</span>
+                                    <span style="color: darkorange;">&#9733;</span> <span style="color: blueviolet;">&#9733;</span> <span style="color: blueviolet;">&#9733;</span> <span style="color: blueviolet;">&#9733;</span>
+                                </div>
+                                <p class="description flex-grow-1">Professional planners delivering unforgettable corporate events.</p>
+                                <div class="d-flex gap-2 mt-auto pt-3">
+                                    <button class="btn btn-primary-custom flex-fill rounded-pill">View Profile</button>
+                                    <button class="btn btn-outline-custom flex-fill rounded-pill">Contact</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- COMPANY CARD 9 -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card h-100 company-list-card d-flex flex-column">
+                            <img src="img/image3 (9).jpeg" class="card-img-top card-img-custom p-3" style="border-radius: 20px;" alt="Gelos Events">
+                            <div class="card-body d-flex flex-column pt-1">
+                                <h3 class="h5 company-name fw-bold">Gelos Events</h3>
+                                <div class="tags mb-2 d-flex flex-wrap gap-1">
+                                    <span class="badge rounded-pill tag-badge">Decor</span>
+                                    <span class="badge rounded-pill tag-badge">Weddings</span>
+                                </div>
+                                <div class="rating mb-2">
+                                    <span style="color: darkorange;">&#9733;</span><span class="fw-bold ms-1" style="color: blueviolet;">4.0</span>
+                                    <span style="color: darkorange;">&#9733;</span> <span style="color: blueviolet;">&#9733;</span> <span style="color: blueviolet;">&#9733;</span>
+                                </div>
+                                <p class="description flex-grow-1">Creative decorators bringing dream wedding designs to life.</p>
+                                <div class="d-flex gap-2 mt-auto pt-3">
+                                    <button class="btn btn-primary-custom flex-fill rounded-pill">View Profile</button>
+                                    <button class="btn btn-outline-custom flex-fill rounded-pill">Contact</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer from index.html -->
+    <footer class="footer py-5 mt-auto bg-custom">
+        <div class="container">
+            <div class="row g-4 justify-content-between">
+                <div class="col-md-6 col-lg-3 text-center text-md-start">
+                    <img src="img/Party-themed_logo_for_TEE_Event_Hub-removebg-preview.png" alt="Logo" class="img-fluid mb-3 w-50" style="margin-top: -30px;">
+                    <p class="text-wheat ps-md-4" style="margin-top: -20px;">Connecting you to the best event planners and companies for all your special occassions.</p>
+                </div>
+
+                <div class="col-md-6 col-lg-3 text-center text-md-start text-lg-center">
+                    <h3 class="h5 mb-3 text-goldenrod">Quick Links</h3>
+                    <ul class="list-unstyled d-inline-block text-start" style="padding-left: 1rem; list-style-type: disc;">
+                        <li class="mb-2 text-wheat"><a href="index.html" class="text-wheat text-decoration-none link-hover-goldenrod">Home</a></li>
+                        <li class="mb-2 text-wheat"><a href="about.html" class="text-wheat text-decoration-none link-hover-goldenrod">About</a></li>
+                        <li class="mb-2 text-wheat"><a href="categories.html" class="text-wheat text-decoration-none link-hover-goldenrod">Categories</a></li>
+                        <li class="mb-2 text-wheat"><a href="companies.html" class="text-wheat text-decoration-none link-hover-goldenrod">Companies</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-6 col-lg-3 text-center text-md-start text-lg-center">
+                    <h3 class="h5 mb-3 text-goldenrod">Categories</h3>
+                    <ul class="list-unstyled d-inline-block text-start" style="padding-left: 1rem; list-style-type: disc;">
+                        <li class="mb-2 text-wheat">Weddings</li>
+                        <li class="mb-2 text-wheat">Birthdays</li>
+                        <li class="mb-2 text-wheat">Corporate Events</li>
+                        <li class="mb-2 text-wheat">Concerts</li>
+                    </ul>
+                </div>
+
+                <div class="col-md-6 col-lg-3 text-center text-md-start">
+                    <h3 class="h5 mb-3 text-goldenrod">Contact Us</h3>
+                    <div class="d-inline-block text-start">
+                        <span class="d-block mb-2 text-wheat"><i class="fas fa-envelope-open text-white me-2"></i> teeeventhub@gmail.com</span>
+                        <span class="d-block mb-2 text-wheat"><i class="fa fa-phone text-white me-2"></i> +234 806 268 8773</span>
+                        <span class="d-block mb-2 text-wheat"><i class="fas fa-map-marker-alt text-white me-2"></i> Imsu Junction Owerri, Nigeria</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row border-top border-purple text-center" style="margin-top: 50px; padding-top: 20px;">
+                <div class="col-12">
+                    <marquee behavior="" direction=""><h4 class="h6 text-goldenrod mb-0 fw-bold">@ 2026 TEE Event Hub. All rights reserved.</h4></marquee>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="dist/js/bootstrap.bundle.min.js"></script>
+    <script src="dist/js/all.js"></script>
+</body>
+</html>

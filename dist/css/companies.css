@@ -1,0 +1,85 @@
+.filter-badge {
+    background-color: transparent;
+    color: rgb(58, 18, 96);
+    border: 1px solid blueviolet;
+    padding: 8px 16px;
+    font-size: 0.95rem;
+    font-weight: normal;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.filter-badge:hover, .filter-badge.active-filter {
+    background-color: blueviolet;
+    color: wheat;
+}
+
+.search-input {
+    background-color: white;
+    color: rgb(58, 18, 96);
+    border: 1px solid blueviolet;
+}
+
+.search-input::placeholder {
+    color: rgba(58, 18, 96, 0.6);
+}
+
+.company-list-card {
+    background: plum;
+    border: 1px solid blueviolet;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgb(98, 49, 145);
+    transition: 0.4s;
+    overflow: hidden;
+}
+
+.company-list-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.card-img-custom {
+    height: 200px;
+    object-fit: cover;
+}
+
+.company-name {
+    color: rgb(101, 24, 173);
+}
+
+.tag-badge {
+    background-color: blueviolet;
+    color: plum;
+    font-weight: normal;
+    font-size: 0.8rem;
+    padding: 6px 14px;
+}
+
+.description {
+    color: blueviolet;
+    font-size: 0.95rem;
+}
+
+.btn-primary-custom {
+    background: #6a3cc4;
+    color: wheat;
+    border: none;
+    transition: 0.3s;
+}
+
+.btn-primary-custom:hover {
+    background: #502b96;
+    color: white;
+}
+
+.btn-outline-custom {
+    border: 1px solid #6a3cc4;
+    background: wheat;
+    color: #6a3cc4;
+    transition: 0.3s;
+}
+
+.btn-outline-custom:hover {
+    background: #6a3cc4;
+    color: wheat;
+}

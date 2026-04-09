@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tee Event Hub - Register</title>
+    <link rel="stylesheet" href="dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="dist/css/index.css">
+    <link rel="stylesheet" href="dist/css/register.css">
+</head>
+<body class="d-flex flex-column min-vh-100 section-bg shadow-none gap-0 m-0 align-items-center justify-content-center py-5">
+
+    <!-- Navbar from index.html -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-custom fixed-top w-100">
+        <div class="container-fluid px-4">
+            <a class="navbar-brand logo" href="index.html">
+                <img class="logo-image" src="img/Party-themed_logo_for_TEE_Event_Hub-removebg-preview.png" alt="Logo" style="width: 50px;">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav links">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="categories.html">Categories</a></li>
+                    <li class="nav-item"><a class="nav-link" href="companies.html">Companies</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container d-flex justify-content-center align-items-center flex-grow-1" style="margin-top: 80px;">
+        <div class="form-card px-4 py-5 rounded-4 shadow-lg w-100" style="max-width: 900px;">
+            <h1 class="h3 fw-bold mb-2 text-goldenrod text-center text-md-start">Register As A Member</h1>
+            <p class="text-wheat mb-4 text-center text-md-start">Fill in your details. Our team will contact you within 24 hours.</p>
+
+            <form>
+                <div class="row g-4">
+                    <div class="col-md-6">
+                        <label class="form-label text-wheat fw-bold letter-spacing-1">Company Name *</label>
+                        <input type="text" class="form-control auth-input" placeholder="e.g. De Shield Events">
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label text-wheat fw-bold letter-spacing-1">Event Category *</label>
+                        <select class="form-select auth-input">
+                            <option selected disabled>Select a category</option>
+                            <option value="Weddings">Weddings</option>
+                            <option value="Birthdays">Birthdays</option>
+                            <option value="Corporate Events">Corporate Events</option>
+                            <option value="Concerts">Concerts</option>
+                            <option value="Social Gatherings">Social Gatherings</option>
+                        </select>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label text-wheat fw-bold letter-spacing-1">Contact Person *</label>
+                        <input type="text" class="form-control auth-input" placeholder="e.g. Thesia Ifediba">
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label text-wheat fw-bold letter-spacing-1">Phone Number *</label>
+                        <div class="input-group">
+                            <select class="form-select auth-input flex-grow-0 w-auto" style="border-right: 1px solid rgba(138, 43, 226, 0.3) !important; max-width: 140px;">
+                                <option value="+234">🇳🇬 (+234)</option>
+                                <option value="+1">🇺🇸 (+1)</option>
+                                <option value="+44">🇬🇧 (+44)</option>
+                                <option value="+233">🇬🇭 (+233)</option>
+                                <option value="+27">🇿🇦 (+27)</option>
+                            </select>
+                            <input type="tel" class="form-control auth-input" placeholder="Enter phone number">
+                        </div>
+                    </div>
+
+                    <div class="col-12">
+                        <label class="form-label text-wheat fw-bold letter-spacing-1">Business Email *</label>
+                        <input type="email" class="form-control auth-input" placeholder="hello@yourcompany.com">
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label text-wheat fw-bold letter-spacing-1">City / Region *</label>
+                        <input type="text" class="form-control auth-input" placeholder="e.g. Lagos, Nigeria">
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label text-wheat fw-bold letter-spacing-1">Website (Optional)</label>
+                        <input type="url" class="form-control auth-input" placeholder="https://yourcompany.com">
+                    </div>
+
+                    <div class="col-12">
+                        <label class="form-label text-wheat fw-bold letter-spacing-1">Tell Us About Your Events</label>
+                        <textarea class="form-control auth-input" rows="3" placeholder="Briefly describe the types of events you organise and your typical audience..."></textarea>
+                    </div>
+
+                    <div class="col-12">
+                        <label class="form-label text-wheat fw-bold letter-spacing-1">Expected Events Per Year</label>
+                        <select class="form-select auth-input">
+                            <option selected disabled>Select a range</option>
+                            <option value="1-10">1 - 10</option>
+                            <option value="10-50">10 - 50</option>
+                            <option value="50-100">50 - 100</option>
+                            <option value="100+">100+</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-check mt-4 mb-4">
+                    <input class="form-check-input custom-checkbox" type="checkbox" id="termsBox">
+                    <label class="form-check-label text-light opacity-75" for="termsBox" style="font-size: 0.9em;">
+                        I agree to the Terms of Service and Privacy Policy. I confirm that my company is a legitimate event organiser.
+                    </label>
+                </div>
+
+                <button type="submit" class="btn btn-goldenrod w-100 py-3 fw-bold rounded-3 fs-5">Submit Registration</button>
+
+                <div class="text-center mt-4">
+                    <p class="text-wheat mb-0">Already a member? <a href="login.html" class="text-goldenrod text-decoration-underline hover-white fw-bold">Log in</a></p>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="dist/js/bootstrap.bundle.min.js"></script>
+    <script src="dist/js/all.js"></script>
+</body>
+</html>

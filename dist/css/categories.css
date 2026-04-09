@@ -1,0 +1,21 @@
+.category-video-card {
+    border: 1px solid blueviolet;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgb(98, 49, 145);
+    background-color: transparent;
+    transition: transform 0.3s, box-shadow 0.3s, background-color 0.3s;
+}
+
+.category-video-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    background-color: #d1a1d1;
+}
+
+.category-video-card video {
+    box-shadow: 0 5px 15px rgb(24, 2, 44);
+}
+
+.pointer-events-none {
+    pointer-events: none;
+}

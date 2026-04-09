@@ -1,0 +1,32 @@
+/* about page */
+.custom-hover-img {
+    transition: transform 0.4s ease;
+    width: 100%;
+    max-width: 480px;
+    height: auto;
+    box-shadow: 0 20px 50px #3d0e5e;
+}
+
+.custom-hover-img:hover {
+    transform: scale(1.03);
+}
+
+@media (max-width: 768px) {
+    .about-section, .mission-section, .vision-section {
+        padding-top: 3rem;
+        padding-bottom: 3rem;
+    }
+    .display-4, .display-5 {
+        font-size: 2.25rem;
+    }
+}
+
+.pulse{
+    animation: pulse 2s ease-in-out infinite;
+}
+
+
+@keyframes pulse{
+    0%, 100%{ transform: scale(0.9);}
+    50%{transform: scale(1.1);}
+}
